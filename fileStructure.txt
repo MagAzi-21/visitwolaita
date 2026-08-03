@@ -1,0 +1,71 @@
+visitwolaita/
+├── .gitignore
+├── README.md
+├── eslint.config.mjs
+├── next-env.d.ts
+├── next.config.ts
+├── package.json
+├── package-lock.json
+├── postcss.config.mjs
+├── tsconfig.json
+├── public/
+│   ├── file.svg
+│   ├── globe.svg
+│   ├── next.svg
+│   ├── vercel.svg
+│   ├── window.svg
+│   └── images/
+│       ├── hero/
+│       ├── culture/
+│       ├── cuisine/
+│       ├── destination/
+│       └── icons/
+└── src/
+    ├── app/
+    │   ├── favicon.ico
+    │   ├── globals.css
+    │   ├── layout.tsx
+    │   ├── page.tsx
+    │   ├── api/
+    │   │   └── contact/
+    │   │       └── route.ts
+    │   ├── contact/
+    │   │   └── page.tsx
+    │   ├── cuisine/
+    │   │   └── page.tsx
+    │   ├── culture/
+    │   │   ├── page.tsx
+    │   │   └── gifaataa/
+    │   │       └── page.tsx
+    │   ├── destinations/
+    │   │   ├── page.tsx
+    │   │   └── [slug]/
+    │   │       └── page.tsx
+    │   └── plan-your-trip/
+    │       └── page.tsx
+    ├── components/
+    │   ├── common/
+    │   │   ├── Navbar.tsx
+    │   │   ├── Footer.tsx
+    │   │   └── SectionHeader.tsx
+    │   ├── sections/
+    │   │   ├── HeroSection.tsx
+    │   │   ├── HighlightsGrid.tsx
+    │   │   ├── FeaturedDestinations.tsx
+    │   │   ├── GifaataaBanner.tsx
+    │   │   └── CulturalPreview.tsx
+    │   └── ui/
+    │       ├── DestinationCard.tsx
+    │       ├── CategoryBadge.tsx
+    │       └── ImageLightbox.tsx
+    ├── data/
+    │   ├── destinations.ts
+    │   ├── events.ts
+    │   ├── cuisine.ts
+    │   └── culture.ts
+    ├── types/
+    │   ├── destination.d.ts
+    │   ├── event.d.ts
+    │   └── culture.d.ts
+    └── lib/
+        └── utils.ts
